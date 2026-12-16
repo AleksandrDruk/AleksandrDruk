@@ -1,20 +1,21 @@
 {
   "since": 2023,
-  "repos": 42,
+  "repos": 43,
   "languages": {
-    "JavaScript": 6200920,
+    "JavaScript": 6204193,
     "HTML": 2011200,
     "CSS": 3459815,
+    "TypeScript": 116821,
+    "GLSL": 22244,
     "PHP": 21778162,
     "Python": 7750,
     "Shell": 1521,
-    "TypeScript": 38059,
     "SCSS": 35656,
     "Less": 5937,
     "Ruby": 161
   },
   "views": {
-    "raw": 1384,
-    "bot": 76
+    "raw": 1387,
+    "bot": 77
   }
 }
